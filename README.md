@@ -23,9 +23,9 @@ Site **03353500** Eagle Creek at Indianapolis, IN is the complete daily 00060 on
 
 Figure 1. Centerton 00060, Centerton lag 1 d, Eagle Creek lag 1 d, Eagle plus Nora plus Fall Creek. Eagle-only overshoots. Weight 7.10 is OLS, not a pour.
 
-![Figure 2. RMSE vs persistence](logs/nora_live/rmse_bars.png)
+![Figure 2. RMSE and MAE vs persistence](logs/nora_live/rmse_bars.png)
 
-Figure 2. Holdout RMSE. Mixes sit below Centerton lag 1 d. Eagle-only sits with cited NWM at the back.
+Figure 2. Holdout RMSE and MAE. Mixes beat persistence on RMSE and lose on MAE. Persistence is the bar. Eagle-only sits with cited NWM at the back.
 
 ## Numbers (test period)
 
