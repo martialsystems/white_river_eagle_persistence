@@ -1,6 +1,6 @@
 # Agent notes: white_river_eagle_persistence
 
-Public GitHub. MIT. Question: Does adding Eagle Creek help you guess tomorrow's flow at Centerton?
+Public GitHub. MITNC-1.0. Question: Does adding Eagle Creek help you guess tomorrow's flow at Centerton?
 
 Science lock: `ea1c0e1`. Not a yes/no. Eagle-only fails (2,421). Mixes cut peak RMSE (1,607 / 1,668 / 1,694 vs 1,795) and lose MAE (823 to 938 vs 810). Lead with RMSE ≠ MAE. Do not re-fit.
 
